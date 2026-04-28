@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sum of Array Elements</title>
+</head>
+<body>
+
+<h2>Sum of Array Elements</h2>
+<p id="result"></p>
+
+<script>
+function sumArray(arr) {
+    let sum = 0;
+
+    for (let i = 0; i < arr.length; i++) {
+        sum += arr[i];
+    }
+
+    return sum;
+}
+
+// Example
+let numbers = [10, 20, 30, 40];
+let total = sumArray(numbers);
+
+document.getElementById("result").innerHTML =
+    "Array: " + numbers.join(", ") + "<br>Sum: " + total;
+</script>
+
+</body>
+</html>

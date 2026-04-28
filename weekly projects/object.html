@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Display Object Keys and Values</title>
+</head>
+<body>
+
+<h2>Student Details</h2>
+<div id="output"></div>
+
+<script>
+function displayObject(obj) {
+    let result = "";
+
+    for (let key in obj) {
+        result += key + " : " + obj[key] + "<br>";
+    }
+
+    document.getElementById("output").innerHTML = result;
+}
+
+// Example
+let student = {
+    name: "Rahul",
+    age: 21,
+    course: "CSE"
+};
+
+displayObject(student);
+</script>
+
+</body>
+</html>

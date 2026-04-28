@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FizzBuzz Program</title>
+</head>
+<body>
+
+<h2>FizzBuzz from 1 to 50</h2>
+<div id="output"></div>
+
+<script>
+let result = "";
+
+for (let i = 1; i <= 50; i++) {
+    if (i % 3 === 0 && i % 5 === 0) {
+        result += "FizzBuzz<br>";
+    } else if (i % 3 === 0) {
+        result += "Fizz<br>";
+    } else if (i % 5 === 0) {
+        result += "Buzz<br>";
+    } else {
+        result += i + "<br>";
+    }
+}
+
+document.getElementById("output").innerHTML = result;
+</script>
+
+</body>
+</html>

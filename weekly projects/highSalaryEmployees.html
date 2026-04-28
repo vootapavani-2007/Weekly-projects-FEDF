@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>High Salary Employees</title>
+</head>
+<body>
+
+<h2>High Salary Employees</h2>
+<p id="result"></p>
+
+<script>
+function highSalaryEmployees(employees) {
+    let result = [];
+
+    for (let i = 0; i < employees.length; i++) {
+        if (employees[i].salary > 50000) {
+            result.push(employees[i].name);
+        }
+    }
+
+    return result;
+}
+
+let employees = [
+    { name: "Amit", salary: 45000 },
+    { name: "Sita", salary: 60000 },
+    { name: "Ravi", salary: 75000 },
+    { name: "Neha", salary: 30000 }
+];
+
+let highSalary = highSalaryEmployees(employees);
+
+document.getElementById("result").innerHTML = highSalary.join(", ");
+</script>
+
+</body>
+</html>
